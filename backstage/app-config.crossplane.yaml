@@ -17,11 +17,11 @@ catalog:
   # the other two come from `just catalog` / `just manager-catalog` (docs/backstage.md).
   locations:
     - type: url
-      target: https://github.com/slavalslutkovsky/kcl-packages/blob/main/catalog/crossplane.yaml
+      target: https://github.com/shluviza/kcl-packages/blob/main/catalog/crossplane.yaml
     - type: url
-      target: https://github.com/slavalslutkovsky/kcl-packages/blob/main/catalog/zerg-api.yaml
+      target: https://github.com/shluviza/kcl-packages/blob/main/catalog/zerg-api.yaml
     - type: url
-      target: https://github.com/slavalslutkovsky/kcl-packages/blob/main/catalog/platform.yaml
+      target: https://github.com/shluviza/kcl-packages/blob/main/catalog/platform.yaml
 
   # Also the catalog backend. A Location may only emit kinds listed here, and the default
   # rules do not include `Resource`, so without this the example-XR entities are dropped

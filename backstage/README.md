@@ -71,7 +71,7 @@ The emitter writes these; nothing has to be hand-maintained per entity:
 | annotation | on | used by |
 |---|---|---|
 | `backstage.io/source-location` | every entity | the "view source" link, and how the GitHub plugins resolve which host/repo an entity belongs to |
-| `github.com/project-slug` | every entity (`slavalslutkovsky/kcl-packages`) | PR card, issues card |
+| `github.com/project-slug` | every entity (`shluviza/kcl-packages`) | PR card, issues card |
 | `jira/project-key` | every entity | the Jira card |
 | `platform.example.org/usage-count`, `/usages` | XRD APIs, Composition Components | how often a capability is actually referenced (compositions + backends + examples + child XRs + devkit rows) |
 | `platform.example.org/backends` / `/backend` | XRD APIs / Composition Components | which clouds implement this XR, and which one a given Composition is |
