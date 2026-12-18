@@ -1,3 +1,17 @@
+## 0.1.5 (2026-12-18)
+
+### 🚀 Features
+
+- **delivery:** own-app lifecycle on app 0.5.0 (XAppKcl, CI-rendered deploys, previews, promotion, supply chain, Backstage) plus pending workspace work ([84c1a9c](https://github.com/shluviza/kcl-packages/commit/84c1a9c))
+
+### 🧱 Updated Dependencies
+
+- Updated manager to 0.1.9
+
+### ❤️ Thank You
+
+- yurikrupnik @yurikrupnik
+
 ## 0.1.4 (2026-12-07)
 
 ### 🚀 Features
