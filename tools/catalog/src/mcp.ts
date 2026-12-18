@@ -43,7 +43,7 @@ import { jiraIssues } from "./jira.ts";
 
 const SERVER_NAME = "kcl-packages-catalog";
 const SERVER_VERSION = "0.1.0";
-const REPO_SLUG_FALLBACK = "slavalslutkovsky/kcl-packages";
+const REPO_SLUG_FALLBACK = "shluviza/kcl-packages";
 /** Protocol revisions this server implements; the first is what it prefers. */
 const PROTOCOL_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 

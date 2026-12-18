@@ -62,7 +62,7 @@ writeFileSync(
       keywords: ['nx', 'nx-plugin', 'kcl', 'kcl-lang', 'crossplane', 'oci'],
       repository: {
         type: 'git',
-        url: 'git+https://github.com/slavalslutkovsky/kcl-packages.git',
+        url: 'git+https://github.com/shluviza/kcl-packages.git',
         directory: 'tools/nx-kcl',
       },
       main: './src/index.js',

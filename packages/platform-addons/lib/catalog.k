@@ -569,10 +569,12 @@ dapr_sidecar_injector:
         requires = ["cert-manager"]
         # istiod first: it is the release `version`/`values` overrides reach.
         # Order is base -> csr -> istiod -> cni, ztunnel, by dependsOn.
+        # Charts from ghcr.io/istio/release/charts, images from docker.io/istio:
+        # Istio left GCP on 2026-12-16 (gcr.io/istio-release, registry.istio.io).
         helm = [
             {
                 id = "istiod"
-                repo = "oci://gcr.io/istio-release/charts"
+                repo = "oci://ghcr.io/istio/release/charts"
                 chart = "istiod"
                 version = "1.30.5"
                 releaseName = "istiod"
@@ -580,6 +582,7 @@ dapr_sidecar_injector:
                 values = yaml.decode("""\
 profile: ambient
 global:
+  hub: docker.io/istio
   caAddress: cert-manager-istio-csr.istio-system.svc:443
 env:
   ENABLE_CA_SERVER: "false"
@@ -595,7 +598,7 @@ pilot:
             }
             {
                 id = "base"
-                repo = "oci://gcr.io/istio-release/charts"
+                repo = "oci://ghcr.io/istio/release/charts"
                 chart = "base"
                 version = "1.30.5"
                 releaseName = "istio-base"
@@ -658,26 +661,29 @@ extraObjects:
             }
             {
                 id = "cni"
-                repo = "oci://gcr.io/istio-release/charts"
+                repo = "oci://ghcr.io/istio/release/charts"
                 chart = "cni"
                 version = "1.30.5"
                 releaseName = "istio-cni"
                 dependsOn = ["istiod"]
                 values = yaml.decode("""\
 profile: ambient
+global:
+  hub: docker.io/istio
 resources:
   requests: {cpu: 20m, memory: 64Mi}
 """)
             }
             {
                 id = "ztunnel"
-                repo = "oci://gcr.io/istio-release/charts"
+                repo = "oci://ghcr.io/istio/release/charts"
                 chart = "ztunnel"
                 version = "1.30.5"
                 releaseName = "ztunnel"
                 dependsOn = ["istiod"]
                 values = yaml.decode("""\
 caAddress: cert-manager-istio-csr.istio-system.svc:443
+hub: docker.io/istio
 resources:
   requests: {cpu: 20m, memory: 64Mi}
 """)
