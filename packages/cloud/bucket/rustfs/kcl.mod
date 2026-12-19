@@ -1,7 +1,7 @@
 [package]
 name = "bucket-rustfs"
 edition = "v0.12.3"
-version = "0.1.7"
+version = "0.1.8"
 
 [dependencies]
 aws-s3 = { path = "../../../providers/aws-s3" }

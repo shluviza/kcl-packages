@@ -1,3 +1,10 @@
+## 0.1.6 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated manager to 0.1.10
+- Updated app to 0.3.3
+
 ## 0.1.5 (2026-12-18)
 
 ### 🚀 Features

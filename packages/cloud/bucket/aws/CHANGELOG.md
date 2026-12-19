@@ -1,3 +1,9 @@
+## 0.1.9 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated federation to 0.1.3
+
 ## 0.1.8 (2026-12-18)
 
 ### 🚀 Features

@@ -1,7 +1,7 @@
 [package]
 name = "hubspoke-gcp"
 edition = "v0.12.3"
-version = "0.1.3"
+version = "0.1.4"
 
 [dependencies]
 gcp-networkconnectivity = { path = "../../../providers/gcp-networkconnectivity" }

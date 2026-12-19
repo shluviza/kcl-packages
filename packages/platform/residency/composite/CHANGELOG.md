@@ -1,3 +1,9 @@
+## 0.1.6 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated kms-xrd to 0.1.4
+
 ## 0.1.5 (2026-12-18)
 
 ### 🚀 Features

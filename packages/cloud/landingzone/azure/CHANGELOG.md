@@ -1,3 +1,13 @@
+## 0.1.4 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated landingzone-contract to 0.1.4
+- Updated landingzone-xrd to 0.1.3
+- Updated hubspoke-xrd to 0.1.4
+- Updated network-xrd to 0.1.3
+- Updated kms-xrd to 0.1.4
+
 ## 0.1.3 (2026-12-18)
 
 ### 🚀 Features

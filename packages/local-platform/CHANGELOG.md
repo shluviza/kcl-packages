@@ -1,3 +1,11 @@
+## 0.1.4 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated cluster to 0.1.9
+- Updated manager to 0.1.10
+- Updated app to 0.3.3
+
 ## 0.1.3 (2026-12-18)
 
 ### 🚀 Features

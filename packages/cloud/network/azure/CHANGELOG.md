@@ -1,3 +1,9 @@
+## 0.1.4 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated network-xrd to 0.1.3
+
 ## 0.1.3 (2026-12-18)
 
 ### 🚀 Features

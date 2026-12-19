@@ -1,3 +1,18 @@
+## 0.1.6 (2026-12-19)
+
+### 🧱 Updated Dependencies
+
+- Updated postgres-azure to 0.1.8
+- Updated cluster-azure to 0.1.8
+- Updated postgres-aws to 0.1.8
+- Updated postgres-gcp to 0.1.8
+- Updated cluster-aws to 0.1.8
+- Updated cluster-gcp to 0.1.8
+- Updated vm-azure to 0.1.9
+- Updated vm-aws to 0.1.8
+- Updated vm-gcp to 0.1.8
+- Updated app to 0.3.3
+
 ## 0.1.5 (2026-12-18)
 
 ### 🚀 Features
