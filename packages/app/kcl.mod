@@ -1,7 +1,7 @@
 [package]
 name = "app"
 edition = "v0.12.3"
-version = "0.3.3"
+version = "0.3.4"
 
 [dependencies]
 chaos-mesh = { path = "../providers/chaos-mesh" }

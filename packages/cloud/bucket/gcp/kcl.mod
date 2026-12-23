@@ -1,7 +1,7 @@
 [package]
 name = "bucket-gcp"
 edition = "v0.12.3"
-version = "0.1.9"
+version = "0.1.10"
 
 [dependencies]
 gcp-storage = { path = "../../../providers/gcp-storage" }

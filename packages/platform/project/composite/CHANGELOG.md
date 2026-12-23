@@ -1,3 +1,9 @@
+## 0.1.5 (2026-12-23)
+
+### 🧱 Updated Dependencies
+
+- Updated app to 0.3.4
+
 ## 0.1.4 (2026-12-19)
 
 ### 🧱 Updated Dependencies

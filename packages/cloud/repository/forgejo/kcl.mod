@@ -1,7 +1,7 @@
 [package]
 name = "repository-forgejo"
 edition = "v0.12.3"
-version = "0.1.9"
+version = "0.1.10"
 
 [dependencies]
 entitlement = { path = "../../../platform/entitlement" }

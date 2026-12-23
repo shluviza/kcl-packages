@@ -1,7 +1,7 @@
 [package]
 name = "vm-aws"
 edition = "v0.12.3"
-version = "0.1.8"
+version = "0.1.9"
 
 [dependencies]
 aws-ec2 = { path = "../../../providers/aws-ec2" }

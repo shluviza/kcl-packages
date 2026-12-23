@@ -1,3 +1,7 @@
+## 0.1.9 (2026-12-23)
+
+This was a version bump only for registry-aws to align it with other projects, there were no code changes.
+
 ## 0.1.8 (2026-12-19)
 
 This was a version bump only for registry-aws to align it with other projects, there were no code changes.

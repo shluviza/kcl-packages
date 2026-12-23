@@ -1,7 +1,7 @@
 [package]
 name = "backup-azure"
 edition = "v0.12.3"
-version = "0.1.3"
+version = "0.1.4"
 
 [dependencies]
 azure-dataprotection = { path = "../../../providers/azure-dataprotection" }

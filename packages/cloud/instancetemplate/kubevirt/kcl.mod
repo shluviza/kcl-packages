@@ -1,7 +1,7 @@
 [package]
 name = "instancetemplate-kubevirt"
 edition = "v0.12.3"
-version = "0.1.3"
+version = "0.1.4"
 
 [dependencies]
 kubevirt = { path = "../../../providers/kubevirt" }

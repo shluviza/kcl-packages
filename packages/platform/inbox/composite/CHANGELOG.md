@@ -1,3 +1,10 @@
+## 0.1.9 (2026-12-23)
+
+### 🧱 Updated Dependencies
+
+- Updated bucket-xrd to 0.1.6
+- Updated queue-xrd to 0.1.6
+
 ## 0.1.8 (2026-12-19)
 
 ### 🧱 Updated Dependencies

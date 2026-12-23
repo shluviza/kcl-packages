@@ -1,3 +1,9 @@
+## 0.1.9 (2026-12-23)
+
+### 🧱 Updated Dependencies
+
+- Updated entitlement to 0.1.7
+
 ## 0.1.8 (2026-12-19)
 
 ### 🧱 Updated Dependencies

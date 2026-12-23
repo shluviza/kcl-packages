@@ -1,7 +1,7 @@
 [package]
 name = "dns-aws"
 edition = "v0.12.3"
-version = "0.1.8"
+version = "0.1.9"
 
 [dependencies]
 aws-route53 = { path = "../../../providers/aws-route53" }

@@ -1,7 +1,7 @@
 [package]
 name = "inbox"
 edition = "v0.12.3"
-version = "0.1.8"
+version = "0.1.9"
 
 [dependencies]
 bucket-xrd = { path = "../../../cloud/bucket/xrd" }

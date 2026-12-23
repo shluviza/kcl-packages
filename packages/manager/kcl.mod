@@ -1,7 +1,7 @@
 [package]
 name = "manager"
 edition = "v0.12.3"
-version = "0.1.10"
+version = "0.1.11"
 
 [dependencies]
 k8s = "1.32.4"

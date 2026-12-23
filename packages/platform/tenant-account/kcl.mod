@@ -1,7 +1,7 @@
 [package]
 name = "tenant-account"
 edition = "v0.12.3"
-version = "0.1.3"
+version = "0.1.4"
 
 [dependencies]
 aws-family = { path = "../../providers/aws-family" }

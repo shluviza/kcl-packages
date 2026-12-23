@@ -1,7 +1,7 @@
 [package]
 name = "name-gcp"
 edition = "v0.12.3"
-version = "0.0.9"
+version = "0.0.10"
 
 [dependencies]
 gcp-storage = { path = "../../../providers/gcp-storage" }

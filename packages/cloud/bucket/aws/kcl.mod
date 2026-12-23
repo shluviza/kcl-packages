@@ -1,7 +1,7 @@
 [package]
 name = "bucket-aws"
 edition = "v0.12.3"
-version = "0.1.9"
+version = "0.1.10"
 
 [dependencies]
 aws-iam = { path = "../../../providers/aws-iam" }

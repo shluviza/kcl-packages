@@ -1,7 +1,7 @@
 [package]
 name = "vm-azure"
 edition = "v0.12.3"
-version = "0.1.9"
+version = "0.1.10"
 
 [dependencies]
 azure-compute = { path = "../../../providers/azure-compute" }
