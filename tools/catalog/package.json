@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Scans packages/** for XRDs, Compositions and example XRs; emits Backstage catalog entities, a dependency graph and refactor findings, and serves the same data over MCP.",
   "dependencies": {
-    "smol-toml": "^1.9.0",
+    "smol-toml": "^1.9.1",
     "yaml": "^2.9.0"
   }
 }
